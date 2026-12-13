@@ -45,4 +45,6 @@ I build with AI coding agents, any of them, with deep hands-on experience in **C
 - **[File Routing Engine](https://github.com/anas-desoki-dev/file-routing-engine):** finds each incoming document's project folder from its serial number and moves it to network drives, with typo detection, ZIP batching, and long-path support.
 
 <!-- PROBLEM SOLVING (added at the first milestone, see AGENTS.md): "Solved N problems · repo link". -->
-<!-- CONNECT (added when the LinkedIn profile is updated): "LinkedIn: <link>". -->
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/anas-desoki-324ba7256)
