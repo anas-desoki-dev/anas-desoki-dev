@@ -10,15 +10,6 @@ I turn business problems into practical software: tools that save time, effort, 
 - 💼 **Document Controller** in the construction industry.
 - 🛠️ Developing my own software for the construction industry.
 
-## How I build
-
-I build with AI coding agents, any of them, with deep hands-on experience in **Claude (Claude Code)**. I stay the engineer in charge: I direct the agent, set the requirements and the rules, decide the trade-offs, and review every change before it lands.
-
-- **Tests on every change:** unit and database tests, plus **mutation testing** to prove the tests catch real mistakes.
-- **Independent security reviews** on anything that touches sign-in, permissions, files, or data.
-- **Strict TypeScript** and automatic checks on every pull request: lint, types, secret scanning, static analysis, and a dependency audit.
-- **Small pull requests**, each one tested before it is merged.
-
 ## Tech stack
 
 | Area | Tools |
@@ -43,6 +34,11 @@ I build with AI coding agents, any of them, with deep hands-on experience in **C
 - **[PDF OCR Auto-Renamer](https://github.com/anas-desoki-dev/pdf-ocr-auto-renamer):** reads serial numbers from scanned PDFs with OCR (OpenCV + Tesseract), matches them against the project's structure, and renames each file; unclear cases go to a review window.
 - **[Approval Code Extractor](https://github.com/anas-desoki-dev/approval-code-extractor):** reads consultants' approval codes (A/B/C/D) from digital PDFs by their markup and text positions, logs them in Excel, and standardizes folder and archive names.
 - **[File Routing Engine](https://github.com/anas-desoki-dev/file-routing-engine):** finds each incoming document's project folder from its serial number and moves it to network drives, with typo detection, ZIP batching, and long-path support.
+
+## How I work
+
+I use AI coding agents as a force multiplier: any of them, with deep hands-on experience in Claude Code.
+I own the result: I set the requirements, make the trade-offs, and review every change with tests and security checks before it ships.
 
 <!-- PROBLEM SOLVING (added at the first milestone, see AGENTS.md): "Solved N problems · repo link". -->
 ## Connect
