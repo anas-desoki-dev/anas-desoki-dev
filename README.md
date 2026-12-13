@@ -18,7 +18,7 @@ I turn business problems into practical software: tools that save time, effort, 
 | Frontend | Angular · React / Next.js · HTML · CSS · RTL & i18n (Arabic / English) |
 | Backend | Node.js · NestJS · REST APIs |
 | Data | PostgreSQL · Redis |
-| DevOps | Git · GitHub Actions · Docker |
+| DevOps | Git · GitHub Actions · Docker · Docker Compose |
 | Automation | Python desktop tools · OCR · PDF processing |
 | AI-assisted engineering | Any AI coding agent · deep hands-on experience with Claude Code · every change reviewed: tests, mutation testing, independent security reviews |
 
