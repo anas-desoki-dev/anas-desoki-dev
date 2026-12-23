@@ -1,6 +1,6 @@
 # Anas Desoki
 
-**Full-Stack Developer · JavaScript · TypeScript · Angular · React · Next.js · Node.js · Nest.js | Software for Construction & Document Control | CS Postgraduate Diploma @ Cairo University**
+**Full-Stack Developer · JavaScript · TypeScript · Angular · React · Next.js · Node.js · NestJS | Software for Construction & Document Control | CS Postgraduate Diploma @ Cairo University**
 
 I turn business problems into practical software: tools that save time, effort, and money, and make people's daily work easier.
 1+ year in construction document control showed me where the hours go. Code is how I give them back.
