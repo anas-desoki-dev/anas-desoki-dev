@@ -9,6 +9,7 @@ I turn business problems into practical software: tools that save time, effort, 
 
 - 💼 **Document Controller** in the construction industry.
 - 🛠️ Developing my own software for the construction industry.
+- 🎓 Studying for a Postgraduate Diploma in Computer Science at Cairo University.
 
 ## Tech stack
 
